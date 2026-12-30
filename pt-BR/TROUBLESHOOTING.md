@@ -29,11 +29,11 @@ e procure o primeiro erro acima de `BUILD FAILED` em `logs/build_game.log`.
 
 ## A tela fica preta, o jogo está lento ou não aparece imagem
 
-Uma partida pode levar até meio minuto para carregar. A janela avisa que está carregando: não a feche, ou a partida
+Uma partida pode levar até um minuto para carregar. A janela avisa que está carregando: não a feche, ou a partida
 conta como abandonada. Só é um defeito se ela continuar preta depois de um minuto.
 
 Nesse caso, feche o jogo. Em **Configurações**, desmarque **Tela cheia** e escolha **Automático** em **Renderizador**.
-Se não funcionar, tente **Direct3D 11** se estiver disponível. Reduza a resolução para **Nativa** e teste offline.
+Se não funcionar, tente **Direct3D 11** se estiver disponível. É lento demais para lutar, mas mostra se o jogo abre. Reduza a resolução para **Nativa** e teste offline.
 Se o jogo continuar travando, leia `logs/launcher/last_run.log` antes de abri-lo de novo.
 
 ## O controle não responde

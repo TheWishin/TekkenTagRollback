@@ -28,11 +28,11 @@ use **Open build log** and look for the first error above `BUILD FAILED` in `log
 
 ## Black window, slow play or no picture
 
-A match can take up to half a minute to load. The window says that it is loading: do not close it, or the match
+A match can take up to a minute to load. The window says that it is loading: do not close it, or the match
 counts as left. Only a window that is still black after a minute is a fault.
 
 If that happens, close the game. In **Settings**, turn fullscreen off and set **Renderer** to **Auto**.
-If that fails, try Direct3D 11 if offered. Lower the resolution to native and test offline.
+If that fails, try Direct3D 11 if offered. It is too slow for fights, but it shows whether the game starts. Lower the resolution to native and test offline.
 If the game still stops, check `logs/launcher/last_run.log` before launching again.
 
 ## My controller does nothing

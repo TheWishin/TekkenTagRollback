@@ -26,11 +26,11 @@ Cherche la première erreur avant `BUILD FAILED` dans `logs/build_game.log`.
 
 ## Écran noir, jeu lent ou blocage
 
-Un match peut mettre jusqu’à une demi-minute à charger. La fenêtre l’indique : laisse-la ouverte, sinon
+Un match peut mettre jusqu’à une minute à charger. La fenêtre l’indique : laisse-la ouverte, sinon
 le match compte comme abandonné. Ce n’est une panne que si elle reste noire après une minute.
 
 Dans ce cas, ferme le jeu. Dans **Paramètres**, désactive **Plein écran** et règle **Moteur de rendu** sur **Auto**.
-Si nécessaire, essaie **Direct3D 11** si cette option est disponible. Reviens à la résolution native
+Si nécessaire, essaie **Direct3D 11** si cette option est disponible. C’est trop lent pour un combat, mais tu verras si le jeu démarre. Reviens à la résolution native
 et teste le jeu hors ligne. Si le jeu s’arrête encore, consulte `logs/launcher/last_run.log` avant de le relancer.
 
 ## La manette ne répond pas

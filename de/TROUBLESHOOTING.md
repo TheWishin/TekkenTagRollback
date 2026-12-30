@@ -16,9 +16,9 @@ Schließe das Spiel und warte, bis andere laufende Vorgänge zum Erstellen des S
 
 ## Das Bild bleibt schwarz oder das Spiel läuft langsam
 
-Ein Match kann bis zu einer halben Minute laden. Das Fenster zeigt an, dass es lädt: Schließe es nicht, sonst gilt das Match als verlassen. Erst ein Fenster, das nach einer Minute noch schwarz ist, ist ein Fehler.
+Ein Match kann bis zu einer Minute laden. Das Fenster zeigt an, dass es lädt: Schließe es nicht, sonst gilt das Match als verlassen. Erst ein Fenster, das nach einer Minute noch schwarz ist, ist ein Fehler.
 
-Dann schließe das Spiel. Deaktiviere unter **Einstellungen** die Option **Vollbild** und stelle **Renderer** auf **Automatisch**. Versuche bei Bedarf **Direct3D 11**. Stelle die Auflösung auf **Nativ** und teste offline. Falls das Spiel wieder stoppt, sieh vor dem nächsten Start in `logs/launcher/last_run.log` nach.
+Dann schließe das Spiel. Deaktiviere unter **Einstellungen** die Option **Vollbild** und stelle **Renderer** auf **Automatisch**. Versuche bei Bedarf **Direct3D 11**. Für Kämpfe ist das zu langsam, aber du siehst, ob das Spiel startet. Stelle die Auflösung auf **Nativ** und teste offline. Falls das Spiel wieder stoppt, sieh vor dem nächsten Start in `logs/launcher/last_run.log` nach.
 
 ## Der Controller reagiert nicht
 
