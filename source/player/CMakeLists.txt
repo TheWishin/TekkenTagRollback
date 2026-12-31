@@ -21,7 +21,7 @@ set(PS2PLAY_NET_ROOT "${repo}")
 set(PS2PLAY_DLL_ENGINE "${PS2_ENGINE}" CACHE PATH "Engine with gamedll/")
 set(PS2PLAY_STATIC_ID "" CACHE STRING "Game id for a private static build")
 add_executable(ps2play WIN32
-    main.cpp settings.cpp audio.cpp video.cpp graphics.cpp loading.cpp boot.cpp audit.cpp match.cpp unlock.cpp
+    main.cpp settings.cpp audio.cpp video.cpp measure.cpp graphics.cpp loading.cpp boot.cpp audit.cpp match.cpp unlock.cpp
     pads/pads.cpp pads/fake.cpp
     "${host}/play/tekken5.manifest" "${host}/play/card_store.cpp"
     "${host}/threads.cpp" "${host}/irongs_observer.cpp" "${host}/audit.cpp"
@@ -30,6 +30,7 @@ target_include_directories(ps2play PRIVATE "${host}" "${PS2_ENGINE}/runtime/src"
 target_compile_options(ps2play PRIVATE -Wall -Wextra)
 target_compile_definitions(ps2play PRIVATE T5_IRONGS _CRT_SECURE_NO_WARNINGS)
 target_link_options(ps2play PRIVATE -Xlinker /Brepro)
+program_details(ps2play "GPL-3.0-or-later" "Plays the game built from your own disc" NO_DEBUG_ENTRY)
 target_link_libraries(ps2play PRIVATE ps2runtime coregs SDL3::SDL3-static Threads::Threads
     user32 gdi32 winmm setupapi hid dinput8 dxguid bcrypt shell32)
 if(T5_GAME_DLL)

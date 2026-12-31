@@ -1,5 +1,27 @@
 # Tekken 5 Rollback · Histórico de versões
 
+## 0.1.0-beta.5
+
+O Microsoft Defender não toma mais os programas de compilação por um trojan, e as partidas online estão mais fluidas.
+
+- **Alarme falso de vírus:** o Microsoft Defender tomou pequenos programas do pacote por um trojan, só por suposição (`Wacatac…!ml`): `eerecomp.exe` e `vurecomp.exe`, que traduzem o jogo no seu PC. Eles eram inofensivos, mas não mostravam nome nem versão ao Windows. Agora cada programa nosso diz o que é e o que faz, e verificamos cada um separadamente antes de um lançamento.
+- **Partidas online mais fluidas:** depois de uma correção, o jogo não desenha mais uma imagem inteira a mais. Na nossa partida de teste com 100 ms de ping, cerca de um quinto a menos de imagens chegou atrasado.
+- **Os dois jogadores precisam da 0.1.0-beta.5** para uma partida online. Depois de atualizar, compile o jogo mais uma vez: **COMPILAR JOGO**. Saves e configurações continuam lá.
+
+## 0.1.0-beta.4
+
+Tekken, Tekken 2 e Tekken 3 podem ser jogados online, Jinpachi chegou e PCs lentos têm menos trabalho.
+
+- **Tekken, Tekken 2 e Tekken 3 online:** os jogos antigos do Arcade History agora funcionam entre dois PCs, com rollback. Para um desafio ou uma sala, os dois escolhem o mesmo jogo na lista de cenários, por exemplo **Tekken 3 (Arcade History)**. No jogo, START entra, e cada um escolhe lá o seu lutador. Para sair, os dois seguram START e apertam SELECT. Não conta como vitória nem como derrota. Se só um escolheu, a partida é normal. Por um servidor de retransmissão, a sessão termina depois de 20 minutos.
+- **Jinpachi Mishima** pode ser jogado. Em Practice e VS Battle ele fica na imagem do Heihachi: Círculo escolhe o velho, Triângulo o demônio. Online ele está na lista do launcher para partidas casuais. Partidas ranqueadas não o permitem.
+- **Eddy Gordo** fica na imagem da Christie: Triângulo ou Círculo.
+- **Mais trajes online:** Jin, Law, Anna, Xiaoyu, Yoshimitsu, Lee, Asuka, Raven, Bruce e Ganryu agora têm os trajes extras também na lista do launcher.
+- **Arcade History:** as linhas finas nas imagens e nos textos de Tekken, Tekken 2 e Tekken 3 em resoluções altas sumiram.
+- **Menos trabalho para PCs lentos:** enquanto os jogos antigos esperam a próxima imagem, eles não ocupam mais o processador. Tekken e Tekken 2 precisam de cerca de um terço do tempo de antes; Tekken 3, de cerca de 60 por cento.
+- **Placas de vídeo fracas e antigas:** com **Resolução interna → Auto**, o jogo agora testa a sua placa por cerca de meio segundo antes de começar e escolhe a maior imagem que ela consegue desenhar 60 vezes por segundo. Em placas AMD, **Renderizador → Auto** usa o Direct3D 11, que é bem mais rápido nelas. No nosso teste, uma luta no pequeno vídeo integrado de um processador Ryzen passou de 14 para 60 quadros por segundo, com uma imagem menor. Uma luta também envia à placa cerca de um quinto dos comandos de desenho de antes.
+- **Linux:** `play-on-linux.sh` continua iniciando depois de uma atualização pelo launcher.
+- **Os dois jogadores precisam da 0.1.0-beta.4** para uma partida online. Depois de atualizar, compile o jogo mais uma vez: **COMPILAR JOGO**. Saves e configurações continuam lá.
+
 ## 0.1.0-beta.3
 
 As lutas mostram mais, PCs lentos recebem mais ajuda e várias falhas foram corrigidas.
